@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OneYard – job management for trades and contractors</title>
+<meta name="claude:search" content="Marketing website for OneYard, a job management app for trades businesses that goes out under each company's own name and logo. It walks through a real week on a job: pricing, booking engineers, purchase orders, clocking in on site with photos, customer sign-off with a job sheet and getting paid, with small screens from the app and a switchable brand preview. Navy and orange landing page with a short feature list, FAQ and demo request form.">
+<meta name="description" content="OneYard keeps your quotes, diary, timesheets and invoices in one app, with your company's name on it. Built for trades and contractors.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#12233D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Barlow:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#12233D;--or:#E0601A;--or2:#F27A36;--bg:light-dark(#fff,#0b1626);--alt:light-dark(#EEF1F5,#101e33);--card:light-dark(#fff,#15263f);--ink:light-dark(#12233D,#eef1f5);--mut:light-dark(#5B6675,#a9b4c4);--line:light-dark(#dde2e9,#24395a);--acc:light-dark(#C9530F,#F27A36);--head:Barlow,"Arial Narrow",system-ui,sans-serif;--body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--body);overflow-x:clip}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+h1,h2,h3{font-family:var(--head);font-weight:700;letter-spacing:-.01em;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.6vw,46px)}h3{font-size:21px;letter-spacing:0;line-height:1.2}
+p{margin:0}.w{max-width:1240px;margin:auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font:700 16px var(--head);text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.p{background:var(--or);color:#fff}.btn.p:hover{background:#c4520f}
+.btn.g{border-color:currentColor;color:inherit;background:none}.btn.g:hover{background:rgba(127,140,160,.14)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--or2);outline-offset:2px}
+.lede{font-size:clamp(17px,1.6vw,19px);color:var(--mut);max-width:58ch}
+.note{font-size:13px;color:var(--mut)}
+section{padding:clamp(60px,8vw,100px) 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
+.top .w{display:flex;align-items:center;gap:24px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:700 25px "Space Grotesk",system-ui,sans-serif;letter-spacing:-.035em}
+.brand svg{width:36px;height:36px;flex:none}.wm{font-weight:700}.wm i{font-style:normal;color:var(--or2)}
+.top nav{display:flex;gap:4px;margin-left:auto}
+.top nav a{color:#cfd7e3;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:6px}
+.top nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.top .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:800px){.top nav{display:none}.top .btn{margin-left:auto}}
+</style>
+<header class="top"><div class="w">
+ <a class="brand" href="#top" aria-label="OneYard home"><svg viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" rx="24" fill="#fff"/><path d="M33 32 L49 21 H60 V72 H47 V36 L38 43 Z" fill="#12233D"/><g fill="#fff"><rect x="53" y="29" width="7" height="3"/><rect x="56" y="37" width="4" height="3"/><rect x="53" y="45" width="7" height="3"/><rect x="56" y="53" width="4" height="3"/><rect x="53" y="61" width="7" height="3"/></g><rect x="28" y="75" width="40" height="7" rx="3.5" fill="#F27A36"/></svg><b class="wm">One<i>Yard</i></b></a>
+ <nav aria-label="Main"><a href="#week">See it in use</a><a href="#more">What else is in it</a><a href="#brand">Your name on it</a><a href="#faq">Questions</a></nav>
+ <a class="btn p" href="#demo">Book a demo</a>
+</div></header>
+
+<style>
+.hero{background:var(--navy);color:#fff;padding:clamp(44px,6vw,80px) 0 0;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(44px,6.2vw,72px);letter-spacing:-.015em}
+.hero .lede{color:#c3cddb;margin:20px 0 28px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.for{margin-top:26px;color:#a9b4c4;font-size:15px}
+.shot{align-self:end;margin-bottom:-2px}
+@media(max-width:960px){.hero .w{grid-template-columns:1fr}}
+.app{--b:#26282B;--a:#D7263D;background:#f1f3f6;color:#12233D;border-radius:10px 10px 0 0;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);font-size:13px;line-height:1.4}
+.chrome{background:#d9dee6;display:flex;align-items:center;gap:6px;padding:9px 12px}.chrome i{width:10px;height:10px;border-radius:50%;background:#b9c1cc}
+.chrome b{margin-left:12px;background:#fff;border-radius:6px;padding:3px 12px;font-weight:500;color:#5B6675;font-size:12px;flex:1;max-width:280px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ah{background:var(--b);color:#fff;display:flex;align-items:center;gap:16px;padding:0 16px;min-height:50px;border-bottom:3px solid var(--a);transition:background .3s,border-color .3s}
+.lg{display:flex;align-items:center;gap:8px;font:700 16px var(--head);white-space:nowrap}
+.lg i{width:24px;height:24px;border-radius:6px;background:var(--a);display:grid;place-items:center;font-style:normal;font-size:12px;transition:background .3s}
+.ah nav{display:flex;gap:14px;overflow:hidden}.ah nav span{font-size:11px;font-weight:700;opacity:.7;white-space:nowrap}.ah nav span:first-child{opacity:1;box-shadow:0 2px 0 #fff;padding-bottom:3px}
+.ab{padding:16px}
+.ab h4{font:700 19px var(--head);margin:0 0 12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ab h4 em{font:700 11px var(--body);font-style:normal;background:var(--a);color:#fff;padding:6px 10px;border-radius:6px;white-space:nowrap;transition:background .3s}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;border:1px solid #dde2e9;border-radius:8px}
+.kp div{padding:10px 12px;border-right:1px solid #dde2e9}.kp div:last-child{border:0}
+.kp span{font-size:10.5px;color:#5B6675;font-weight:600}.kp b{display:block;font:700 20px var(--head);margin:2px 0}.kp small{color:#5B6675;font-size:10.5px}
+.gd{color:#1e7a46}.bd{color:#b3262d}.wn{color:#9a6412}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.pn{background:#fff;border:1px solid #dde2e9;border-radius:8px;padding:12px}
+.pn h5{margin:0 0 8px;font:700 12.5px var(--head)}
+.row{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-top:1px solid #eef1f5}
+.row small{color:#5B6675;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px;font-size:14px;color:#c3cddb}
+.chips button{min-height:40px;padding:0 14px 0 10px;border-radius:6px;border:2px solid rgba(255,255,255,.25);background:none;color:#fff;font:600 14px var(--body);cursor:pointer;display:flex;align-items:center;gap:8px}
+.chips button i{width:16px;height:16px;border-radius:3px;border:3px solid}
+.chips button[aria-pressed=true]{border-color:#fff;background:rgba(255,255,255,.1)}
+@media(max-width:600px){.kp{grid-template-columns:1fr 1fr}.kp div:nth-child(2){border-right:0}.kp div:nth-child(-n+2){border-bottom:1px solid #dde2e9}.two{grid-template-columns:1fr}.two .pn:last-child{display:none}.ah nav{display:none}}
+</style>
+<div class="hero" id="top"><div class="w">
+ <div>
+  <h1>Every job, quote to payment.</h1>
+  <p class="lede">Quotes, the diary, timesheets, orders, job sheets and invoices in one app. Your engineers use it on their phones, and you can see what every job is making while it’s still on. It carries your company’s name and logo.</p>
+  <div class="cta"><a class="btn p" href="#demo">Book a demo</a></div>
+  <p class="for">For builders, electricians, plumbers, maintenance firms and other trades.</p>
+ </div>
+ <div class="shot">
+  <div class="chips" role="group" aria-label="Show the app with a different company's branding">Show it as:<span class="cs" style="display:contents"></span></div>
+  <div class="app" aria-label="The OneYard home screen with a sample company's branding">
+   <div class="chrome"><i></i><i></i><i></i><b class="url"></b></div>
+   <div class="ah"><div class="lg"><i class="ini"></i><span class="bn"></span></div><nav><span>Dashboard</span><span>Jobs</span><span>Quotes</span><span>Schedule</span><span>Timesheets</span><span>Invoices</span><span>POs</span></nav></div>
+   <div class="ab">
+    <h4><span class="co"></span><em>+ New job</em></h4>
+    <div class="kp">
+     <div><span>Jobs on</span><b>14</b><small>£86,400 of work</small></div>
+     <div><span>Profit on finished jobs</span><b class="gd">27%</b><small>£31,920</small></div>
+     <div><span>Waiting to be paid</span><b>£18,240</b><small>5 invoices, <span class="bd">1 late</span></small></div>
+     <div><span>Quotes sent</span><b>6</b><small>£41,900</small></div>
+    </div>
+    <div class="two">
+     <div class="pn"><h5>Who’s where today</h5>
+      <div class="row"><span><b>08:00 Dan</b><small>Kitchen refit, Mill Lane</small></span></div>
+      <div class="row"><span><b>08:00 Liam</b><small>Kitchen refit, Mill Lane</small></span></div>
+      <div class="row"><span><b>07:30 Priya</b><small>Lighting, Oakfield School</small></span></div></div>
+     <div class="pn"><h5>Jobs making too little</h5>
+      <div class="row"><span><b>Roof repair</b><small>Riverside Housing</small></span><b class="bd">8%</b></div>
+      <div class="row"><span><b>Boiler swap</b><small>12 Elm Road</small></span><b class="wn">14%</b></div></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</div>
+<div class="w" style="padding:12px 20px 16px"><p class="note" style="color:#8d9ab0">Sample companies, people and figures.</p></div>
+</div>
+
+<style>
+.week{padding:clamp(64px,9vw,112px) 0}
+.tape{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:40px;border-top:3px solid var(--ink);background:repeating-linear-gradient(90deg,var(--mut) 0 1px,transparent 1px 16px) 0 0/100% 8px no-repeat,repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 80px) 0 0/100% 14px no-repeat}
+.tape button{background:none;border:0;border-top:4px solid transparent;margin-top:-3px;padding:22px 4px 12px;text-align:left;font:700 17px var(--head);color:var(--mut);cursor:pointer;min-height:44px}
+.tape button[aria-selected=true]{color:var(--ink);border-top-color:var(--or)}
+.tape button:hover{color:var(--ink)}
+.tape .sh{display:none}
+.pane{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:center;padding-top:28px}
+.pane[hidden]{display:none}
+.pane .dy{font:700 15px var(--head);color:var(--mut);margin-bottom:10px}
+.pane h3{font-size:clamp(28px,3.2vw,36px);letter-spacing:-.01em;line-height:1.1;margin-bottom:14px}
+.pane .tx>p:not(.dy){color:var(--mut);font-size:17px;max-width:46ch}
+.pane .nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.nx{min-height:46px;padding:0 18px;border-radius:6px;border:2px solid var(--line);background:none;color:var(--ink);font:700 15px var(--head);cursor:pointer}
+.nx:hover{border-color:var(--ink)}.nx.p{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.pane .scr{background:var(--alt);padding:clamp(20px,4vw,44px);min-height:340px;display:flex;align-items:center;justify-content:center}
+.pane .scr .m{max-width:420px;font-size:14px}
+.m{background:#fff;color:#12233D;border-radius:8px;box-shadow:0 6px 20px rgba(18,35,61,.12);width:100%;font-size:13px;line-height:1.4;overflow:hidden}
+.m .mh{background:#26282B;border-bottom:3px solid #D7263D;color:#fff;padding:8px 12px;font:700 12.5px var(--head);display:flex;justify-content:space-between;gap:8px}
+.m .mb{padding:10px 12px}
+.m .ln{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-top:1px solid #eef1f5}.m .ln:first-child{border:0}
+.m small{color:#5B6675}
+.m .tot{display:flex;justify-content:space-between;margin-top:6px;padding-top:8px;border-top:2px solid #12233D;font-weight:700}
+.m .tag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;border:1.5px solid}
+.m .bar{display:flex;height:12px;border-radius:6px;overflow:hidden;background:#eef1f5;margin:8px 0}
+.m .grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;font-size:11px}
+.m .grid div{background:#f1f3f6;border-radius:4px;padding:5px;min-height:40px}.m .grid b{display:block;font-size:10px;color:#5B6675}
+.m .grid .on{background:#fdecee;border-left:3px solid #D7263D;color:#12233D}
+.m .att{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.m .att span{background:#f1f3f6;border-radius:5px;padding:3px 8px;font-size:11.5px;font-weight:600}
+.m .clk{background:#F27A36;color:#12233D;font-weight:700;font-size:12px;padding:6px 12px}
+.m .two{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}
+.m .two span{border:1.5px solid #26282B;border-radius:6px;text-align:center;padding:5px;font-weight:700;font-size:11.5px}
+.m .pics{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:8px}.m .pics i{aspect-ratio:1;border-radius:4px;background:linear-gradient(135deg,#c9d1dc,#8d9ab0)}
+.m .sig{border-bottom:1.5px solid #12233D;height:44px;margin:4px 0 2px}
+.btn2{display:block;text-align:center;background:#D7263D;color:#fff;border-radius:6px;padding:7px;font-weight:700;margin-top:8px;font-size:12px}
+@media(max-width:860px){.pane{grid-template-columns:1fr;gap:24px}.pane .scr{order:-1;min-height:0}}
+@media(max-width:600px){.tape .lo{display:none}.tape .sh{display:inline}.tape button{font-size:15px}}
+</style>
+<section class="week" id="week"><div class="w">
+ <h2>A week on one job.</h2>
+ <p class="lede" style="margin-top:16px">One bathroom, from the first phone call to getting paid.</p>
+ <div class="tape" role="tablist" aria-label="Days of the job"><button type="button" role="tab" id="t0" aria-controls="p0" aria-selected="true" tabindex="0"><span class="lo">Monday</span><span class="sh">Mon</span></button><button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1"><span class="lo">Tuesday</span><span class="sh">Tue</span></button><button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><span class="lo">Wednesday</span><span class="sh">Wed</span></button><button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><span class="lo">Thursday</span><span class="sh">Thu</span></button><button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1"><span class="lo">Friday</span><span class="sh">Fri</span></button><button type="button" role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1"><span class="lo">The week after</span><span class="sh">After</span></button></div>
+ <div class="pane" role="tabpanel" id="p0" aria-labelledby="t0">
+  <div class="tx"><p class="dy">Monday</p><h3>A customer rings about a new bathroom.</h3><p>Price it on your phone before you’ve left their drive, and see what you’ll make before you send it. Snap a few photos of the room and they stay with the job from then on.</p>
+   <div class="nav"><button type="button" class="nx p" data-go="1">Next: Tuesday</button></div></div>
+  <div class="scr"><div class="m"><div class="mh"><span>New quote</span><span>Bathroom, 9 Mill Lane</span></div><div class="mb">
+   <div class="ln"><span>Labour<br><small>2 people, 3 days</small></span><span>£1,440</span></div>
+   <div class="ln"><span>Suite, tiles, fittings</span><span>£1,850</span></div>
+   <div class="ln"><span>Plasterer</span><span>£350</span></div>
+   <div class="tot"><span>Price to customer</span><span>£4,732</span></div>
+   <div class="att"><span>3 site photos</span><span>Survey.pdf</span></div></div></div></div>
+ </div><div class="pane" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+  <div class="tx"><p class="dy">Tuesday</p><h3>They say yes.</h3><p>One tap turns the quote into a job. Book Dan and Priya in for Thursday. They see it on their phones straight away, with your photos and the survey.</p>
+   <div class="nav"><button type="button" class="nx" data-go="0">Back</button><button type="button" class="nx p" data-go="2">Next: Wednesday</button></div></div>
+  <div class="scr"><div class="m"><div class="mh"><span>Schedule</span><span>This week</span></div><div class="mb">
+   <div class="grid"><div><b>Mon</b></div><div><b>Tue</b></div><div><b>Wed</b></div><div class="on"><b>Thu</b>Dan, Priya<br>Bathroom</div><div class="on"><b>Fri</b>Dan<br>Bathroom</div></div>
+   <span class="btn2">Quote accepted: job created</span></div></div></div>
+ </div><div class="pane" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+  <div class="tx"><p class="dy">Wednesday</p><h3>Order the materials.</h3><p>Send the merchant a purchase order with your logo on it, and add their bill to the job when it arrives. Both count towards what the job has cost.</p>
+   <div class="nav"><button type="button" class="nx" data-go="1">Back</button><button type="button" class="nx p" data-go="3">Next: Thursday</button></div></div>
+  <div class="scr"><div class="m"><div class="mh"><span>Purchase order PO-0031</span><span>City Plumbing</span></div><div class="mb">
+   <div class="ln"><span>Bathroom suite, white</span><span>£980</span></div>
+   <div class="ln"><span>Thermostatic shower kit</span><span>£340</span></div>
+   <div class="ln"><small>Deliver to 9 Mill Lane by Thursday</small></div>
+   <div class="tot"><span>Order total</span><span>£1,320</span></div>
+   <span class="btn2">Download and email to supplier</span></div></div></div>
+ </div><div class="pane" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+  <div class="tx"><p class="dy">Thursday</p><h3>The engineers are on site.</h3><p>Dan taps Directions, clocks in when he arrives and adds photos as he goes. If there’s no signal in the loft, everything saves on his phone and sends itself later.</p>
+   <div class="nav"><button type="button" class="nx" data-go="2">Back</button><button type="button" class="nx p" data-go="4">Next: Friday</button></div></div>
+  <div class="scr"><div class="m" style="max-width:250px;margin:auto"><div class="mh"><span>Today, Dan</span><span>Thu</span></div><div class="clk">On site since 07:58</div><div class="mb">
+   <div class="ln"><span><b>08:00 Bathroom</b><br><small>9 Mill Lane. Key with neighbour at no. 7.</small></span></div>
+   <div class="two"><span>Directions</span><span>Clock out</span></div>
+   <div class="pics"><i></i><i></i><i></i><i></i></div>
+   <div class="ln" style="margin-top:6px"><small>Notes: tap Speak and talk instead of typing</small></div></div></div></div>
+ </div><div class="pane" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+  <div class="tx"><p class="dy">Friday</p><h3>The customer signs it off.</h3><p>Mrs Patel signs on Dan’s phone. A job sheet with every note and photo is ready to email her, so there’s no arguing later about what was done.</p>
+   <div class="nav"><button type="button" class="nx" data-go="3">Back</button><button type="button" class="nx p" data-go="5">Next: The week after</button></div></div>
+  <div class="scr"><div class="m"><div class="mh"><span>Complete and sign off</span><span>Fri</span></div><div class="mb">
+   <small>Customer signature</small>
+   <svg class="sig" viewBox="0 0 220 44" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path d="M8 32c14-22 22-24 20-8s10-14 18-12-4 18 8 14 14-20 22-12 4 16 16 10 18-14 30-6" fill="none" stroke="#12233D" stroke-width="2" stroke-linecap="round"/></svg>
+   <div class="ln"><span>Mrs J. Patel</span><small>19 Dec 2026</small></div>
+   <span class="btn2">Email job sheet to customer</span></div></div></div>
+ </div><div class="pane" role="tabpanel" id="p5" aria-labelledby="t5" hidden>
+  <div class="tx"><p class="dy">The week after</p><h3>Send the bill and see what you made.</h3><p>Turn the job into an invoice with VAT in seconds. Every hour, order and bill is already on the job, so the profit figure is up to date.</p>
+   <div class="nav"><button type="button" class="nx" data-go="4">Back</button><a class="btn p" href="#demo">Book a demo</a></div></div>
+  <div class="scr"><div class="m"><div class="mh"><span>Bathroom, 9 Mill Lane</span><span class="tag" style="color:#fff">Paid</span></div><div class="mb">
+   <div class="ln"><span>Price</span><b>£4,732</b></div>
+   <div class="bar" aria-hidden="true"><i style="width:43%;background:#5B6675"></i><i style="width:25%;background:#26282B"></i><i style="width:32%;background:#1e7a46"></i></div>
+   <div class="ln"><small>Materials and bills £2,046 · Labour £1,192</small></div>
+   <div class="tot"><span>You made</span><span class="gd">£1,494</span></div></div></div></div>
+ </div>
+ <p class="note" style="margin-top:20px">Sample job and figures.</p>
+</div></section>
+
+<style>
+.more{background:var(--alt);padding:clamp(48px,6vw,72px) 0}
+.more .w{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:24px 56px}
+.more h2{font-size:clamp(26px,3.4vw,34px)}
+.mg{margin:0;padding:0;list-style:none}
+.mg li{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:4px 24px;padding:14px 0;border-top:1px solid var(--line)}
+.mg li:last-child{border-bottom:1px solid var(--line)}
+.mg b{font:700 17px/1.35 var(--head)}.mg span{color:var(--mut);font-size:15.5px}
+@media(max-width:860px){.more .w{grid-template-columns:1fr}.mg li{grid-template-columns:1fr}}
+</style>
+<section class="more" id="more"><div class="w">
+ <h2>What else is in it.</h2>
+ <ul class="mg" id="mg"></ul>
+</div></section>
+
+<style>
+.wl{background:var(--navy);color:#fff}
+.wl .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.wl .lede{color:#c3cddb;margin:18px 0 22px}
+.wl ul{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px;color:#dfe5ee}
+.wl li{padding-left:16px;border-left:2px solid rgba(255,255,255,.35)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:20px;align-items:end}
+.inv,.ph{--b:#26282B;--a:#D7263D}
+.inv{background:#fff;color:#12233D;border-radius:8px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4);font-size:13px}
+.inv .ih{background:var(--b);border-bottom:4px solid var(--a);color:#fff;padding:16px 18px;display:flex;justify-content:space-between;gap:10px;align-items:center;transition:background .3s,border-color .3s}
+.inv .ih b{font:700 17px var(--head)}
+.inv .ib{padding:16px 18px}.inv small{color:#5B6675;display:block;font-size:11.5px}
+.inv .ig{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.inv .tl{display:flex;justify-content:space-between;padding:6px 0;border-top:1px solid #eef1f5}.inv .tl:last-child{font-weight:700;border-top:2px solid #12233D}
+.ph{background:#0a0f18;border-radius:30px;padding:9px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.ph .sc{background:#f1f3f6;color:#12233D;border-radius:22px;overflow:hidden;font-size:12px;display:flex;flex-direction:column;height:360px}
+.ph .pt{background:var(--b);color:#fff;padding:22px 12px 10px;border-bottom:3px solid var(--a);font:700 13px var(--head);transition:background .3s,border-color .3s}
+.ph .pc{padding:10px;flex:1;display:grid;gap:7px;align-content:start}
+.ph .vs{background:#fff;border-left:4px solid var(--a);padding:7px 8px;border-radius:4px;transition:border-color .3s}.ph small{color:#5B6675;display:block}
+.ph .bt{background:var(--b);display:grid;grid-template-columns:repeat(4,1fr);border-top:3px solid var(--a);padding:8px 0 12px;transition:background .3s,border-color .3s}
+.ph .bt span{color:rgba(255,255,255,.65);font-size:10px;font-weight:700;text-align:center}
+@media(max-width:960px){.wl .w{grid-template-columns:1fr}}
+@media(max-width:560px){.stage{grid-template-columns:1fr}.ph{display:none}}
+</style>
+<section class="wl" id="brand"><div class="w">
+ <div>
+  <h2>Your name and logo on everything.</h2>
+  <p class="lede">Your team logs in to an app with your name on it. Quotes, job sheets, purchase orders and invoices all go out with your logo across the top. The only sign of us is a small “Powered by OneYard” at the bottom.</p>
+  <ul><li>Your logo, colours and company details</li><li>Your own job and order numbers</li></ul>
+  <div class="chips" role="group" aria-label="Show a different company's branding">Try another:<span class="cs" style="display:contents"></span></div>
+ </div>
+ <div class="stage">
+  <div class="inv" aria-label="An invoice with a sample company's branding">
+   <div class="ih"><b class="bn"></b><span>INV-0058</span></div>
+   <div class="ib">
+    <div class="ig"><div><small>To</small><b>Mrs J. Patel</b><br>9 Mill Lane</div><div><small>Date</small>17 Dec 2026<br><small>Pay by 16 Jan 2027</small></div></div>
+    <p style="margin-bottom:10px">New bathroom, 9 Mill Lane</p>
+    <div class="tl"><span>Work</span><span>£4,732.00</span></div><div class="tl"><span>VAT 20%</span><span>£946.40</span></div><div class="tl"><span>Total</span><span>£5,678.40</span></div>
+    <small style="text-align:center;margin-top:12px">Powered by OneYard</small>
+   </div>
+  </div>
+  <div class="ph" aria-label="An engineer's phone screen with a sample company's branding">
+   <div class="sc"><div class="pt bn"></div>
+    <div class="pc"><b style="font:700 14px var(--head)">Today, Dan</b>
+     <div class="vs"><b>08:00 Bathroom</b><small>9 Mill Lane</small></div>
+     <div class="vs"><b>14:00 Boiler service</b><small>12 Elm Road</small></div>
+     <div class="vs"><b>31.5 hours</b><small>this week</small></div>
+    </div>
+    <div class="bt"><span>Today</span><span>My jobs</span><span>Schedule</span><span>Time</span></div>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.faq .w{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:56px}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font:700 19px var(--head);position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:16px;font-size:26px;color:var(--ink);font-weight:500}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 22px;color:var(--mut);max-width:62ch}
+@media(max-width:860px){.faq .w{grid-template-columns:1fr;gap:24px}}
+</style>
+<section class="faq" id="faq"><div class="w">
+ <h2>Questions</h2>
+ <div id="qa"></div>
+</div></section>
+
+<style>
+.demo{background:var(--navy);color:#fff}
+.demo .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:start}
+.demo .lede{color:#c3cddb;margin:18px 0 24px}
+.demo .ct{display:grid;gap:6px;font-size:17px}.demo .ct a{color:#fff;font-weight:600}
+form{background:var(--card);color:var(--ink);border-radius:10px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form label{display:grid;gap:6px;font-size:14px;font-weight:600}
+form .full{grid-column:1/-1}
+input,textarea{font:16px var(--body);color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:6px;padding:11px 12px;min-height:48px;width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,textarea:focus{border-color:var(--or);outline:0}
+#done{display:none;grid-column:1/-1;background:var(--alt);border-radius:6px;padding:14px 16px;font-size:15px}
+@media(max-width:860px){.demo .w{grid-template-columns:1fr}}
+@media(max-width:520px){form{grid-template-columns:1fr;padding:20px}}
+</style>
+<section class="demo" id="demo"><div class="w">
+ <div>
+  <h2>See it with your name on it.</h2>
+  <p class="lede">A 20-minute demo, set up with your logo, so you can see how it would work for your business.</p>
+  <div class="ct"><span>Email <a id="mail" href="#"></a></span></div>
+ </div>
+ <form id="f" novalidate>
+  <label>Your name<input id="fn" name="name" autocomplete="name"></label>
+  <label>Company<input id="fc" name="company" autocomplete="organization"></label>
+  <label>Email<input id="fe" name="email" type="email" autocomplete="email"></label>
+  <label>Phone<input id="fp" name="phone" type="tel" autocomplete="tel"></label>
+  <label class="full">What trade are you in, and how many of you?<textarea id="fm" name="message"></textarea></label>
+  <div class="full"><button class="btn p" type="submit" style="width:100%">Book my demo</button></div>
+  <p id="done" role="status"></p>
+ </form>
+</div></section>
+
+<style>
+footer{background:#0b1626;color:#a9b4c4;padding:36px 0;font-size:14px}
+footer .w{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 20px;margin-left:auto}footer a{color:#a9b4c4}
+</style>
+<footer><div class="w">
+ <a class="brand" href="#top" style="font-size:21px"><svg viewBox="0 0 96 96" aria-hidden="true" style="width:30px;height:30px"><rect width="96" height="96" rx="24" fill="#fff"/><path d="M33 32 L49 21 H60 V72 H47 V36 L38 43 Z" fill="#12233D"/><rect x="28" y="75" width="40" height="7" rx="3.5" fill="#F27A36"/></svg><b class="wm">One<i>Yard</i></b></a>
+ <span>Every job, quote to payment.</span>
+ <nav aria-label="Footer"><a href="#week">See it in use</a><a href="#more">What else is in it</a><a href="#brand">Your name on it</a><a href="#faq">Questions</a><a href="#demo">Book a demo</a></nav>
+ <span style="flex-basis:100%">© <span id="yr">2026</span> OneYard</span>
+</div></footer>
+
+<script>
+{
+const EMAIL='info@aw-communications.co.uk';
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* sample brands (made up) */
+const B=[
+ {n:'Hartley Building',co:'Hartley Building Ltd',url:'jobs.hartleybuilding.co.uk',b:'#26282B',a:'#D7263D'},
+ {n:'Brightline Electrical',co:'Brightline Electrical',url:'app.brightline-electrical.co.uk',b:'#0F3D33',a:'#E8B93A'},
+ {n:'Northgate Maintenance',co:'Northgate Maintenance Ltd',url:'jobs.northgatemaintenance.co.uk',b:'#2B2E83',a:'#36B7E8'},
+ {n:'Ashby Plumbing',co:'Ashby Plumbing and Heating',url:'jobs.ashbyplumbing.co.uk',b:'#7A1F2B',a:'#F2A65A'}];
+let cur=0;
+function brand(i){cur=i;const x=B[i];
+ $$('.app,.inv,.ph').forEach(e=>{e.style.setProperty('--b',x.b);e.style.setProperty('--a',x.a)});
+ $$('.bn').forEach(e=>e.textContent=x.n);$$('.co').forEach(e=>e.textContent=x.co);
+ $$('.ini').forEach(e=>e.textContent=x.n[0]);$$('.url').forEach(e=>e.textContent=x.url);
+ $$('.cs').forEach(e=>e.innerHTML=B.map((y,j)=>`<button type="button" data-b="${j}" aria-pressed="${j===cur}"><i style="background:${y.b};border-color:${y.a}"></i>${esc(y.n)}</button>`).join(''));}
+document.addEventListener('click',e=>{const c=e.target.closest('[data-b]');if(c)brand(+c.dataset.b)});
+brand(0);
+
+/* week tabs */
+const tabs=[...document.querySelectorAll('.tape [role=tab]')];
+function day(i,focus){i=(i+tabs.length)%tabs.length;tabs.forEach((t,j)=>{const on=j===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;$('#p'+j).hidden=!on});if(focus)tabs[i].focus()}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>day(i));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight')day(i+1,1);if(e.key==='ArrowLeft')day(i-1,1)})});
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){day(+g.dataset.go);$('#week').scrollIntoView({block:'start'})}});
+
+/* the rest */
+const MG=[
+ ['Engineers don’t see your prices','Each engineer logs in to see only the visits they’re booked on. Prices, profit, orders and invoices stay with the office.'],
+ ['A record of every change','Every job and quote keeps a log of who changed what and when, which helps when a customer queries something.'],
+ ['Unsent job sheets flagged','The dashboard lists signed-off jobs whose job sheet hasn’t gone to the customer yet.'],
+ ['New starters','Add someone in Settings and they get a welcome email to set their own password. You can reset a password in seconds.']];
+$('#mg').innerHTML=MG.map(([t,d])=>`<li><b>${t}</b><span>${d}</span></li>`).join('');
+
+/* questions */
+const Q=[
+ ['Do my engineers need to download anything?','No. It opens in the phone’s browser, and they can add it to their home screen like any other app.'],
+ ['Can I invoice part of a job?','Yes. Send a deposit, stage payments and a final bill. You can see how much of the job has been billed and paid.'],
+ ['Do I have to set it all up myself?','No. We put in your logo, colours, team and prices, then show everyone how to use it.']];
+$('#qa').innerHTML=Q.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+/* contact */
+const m=$('#mail');m.textContent=EMAIL;m.href='mailto:'+EMAIL;
+$('#f').addEventListener('submit',e=>{e.preventDefault();
+ const v=id=>$('#'+id).value.trim(),d=$('#done');d.style.display='block';
+ if(!v('fn')||!v('fc')||!/^\S+@\S+\.\S+$/.test(v('fe'))){d.textContent='Please add your name, company and email.';return}
+ const body=`Name: ${v('fn')}\nCompany: ${v('fc')}\nEmail: ${v('fe')}\nPhone: ${v('fp')}\n\n${v('fm')}`;
+ location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('OneYard demo: '+v('fc'))+'&body='+encodeURIComponent(body);
+ d.textContent='Your email app should open with this filled in. If it doesn’t, email '+EMAIL+'.';});
+$('#yr').textContent=new Date().getFullYear();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
